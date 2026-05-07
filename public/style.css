@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #f4f6f8;
+  color: #101828;
+}
+
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #111827, #243247);
+  color: white;
+  border-radius: 28px;
+  padding: 34px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 20px 45px rgba(16, 24, 40, 0.18);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #86efac;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: 42px;
+  line-height: 1.05;
+}
+
+.sub {
+  max-width: 760px;
+  font-size: 18px;
+  color: #d1d5db;
+  line-height: 1.45;
+}
+
+.status-wrap {
+  min-width: 230px;
+  text-align: right;
+}
+
+.status {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.14);
+  border: 1px solid rgba(255,255,255,0.2);
+  font-weight: 800;
+}
+
+.health {
+  margin-top: 12px;
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.card, .panel, .conversation {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  margin-top: 22px;
+  box-shadow: 0 12px 30px rgba(16, 24, 40, 0.08);
+}
+
+.mode-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.mode-card {
+  border: 1.5px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.mode-card.selected {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.mode-card span {
+  display: block;
+  margin-top: 6px;
+  color: #667085;
+  line-height: 1.4;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 22px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+button.secondary {
+  background: #111827;
+}
+
+.hint {
+  color: #667085;
+  margin-bottom: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.text {
+  min-height: 105px;
+  font-size: 19px;
+  line-height: 1.5;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 16px;
+  white-space: pre-wrap;
+}
+
+.muted {
+  color: #667085;
+}
+
+.message {
+  padding: 14px 16px;
+  border-radius: 16px;
+  margin: 10px 0;
+  line-height: 1.5;
+  font-size: 16px;
+}
+
+.user {
+  background: #eff6ff;
+}
+
+.agent {
+  background: #ecfdf3;
+}
+
+.system {
+  background: #fff7ed;
+}
+
+@media (max-width: 850px) {
+  .hero, .grid, .mode-row {
+    display: block;
+  }
+
+  .status-wrap {
+    margin-top: 20px;
+    text-align: left;
+  }
+
+  .mode-card {
+    margin-top: 12px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
